@@ -1,6 +1,6 @@
 # AEGIS
 
-**AEGIS（イージス）** は、地震・津波・天気の情報をひと目で把握できる防災アシスタントです。
+**AEGIS（イージス）** は、地震・津波・気象・河川から、大気環境や交通量の異常まで、災害につながる情報をひと目で把握できる防災アシスタントです。
 この組織は AEGIS の各実装と、配信ハブ **A.A.S（Aegis Alert Service）** をまとめた開発組織です。
 
 - 🌐 Web 版: [bosai.vercel.app](https://bosai.vercel.app)（[mabu-works](https://github.com/mabu-works) で公開）
